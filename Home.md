@@ -10,3 +10,4 @@ This is a list of potentials ideas to improve Xen Orchestra. It helps to get cre
 * Call DHCP API to provision via MAC [#351](https://github.com/vatesfr/xen-orchestra/issues/351)
 * External cloud provider instances display [#398](https://github.com/vatesfr/xen-orchestra/issues/398)
 * REST API [#700](https://github.com/vatesfr/xen-orchestra/issues/700)
+* XS HA via XOA [#1540](https://github.com/vatesfr/xen-orchestra/issues/1540)
