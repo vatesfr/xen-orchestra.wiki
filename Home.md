@@ -8,3 +8,5 @@ This is a list of potentials ideas to improve Xen Orchestra. It helps to get cre
 * Templating stacks (upload a text file to generate automatically all VMs) [#248](https://github.com/vatesfr/xen-orchestra/issues/248)
 * Upload ISO to NFS ISO SR via XO [#288](https://github.com/vatesfr/xen-orchestra/issues/288)
 * Call DHCP API to provision via MAC [#351](https://github.com/vatesfr/xen-orchestra/issues/351)
+* External cloud provider instances display [#398](https://github.com/vatesfr/xen-orchestra/issues/398)
+* REST API [#700](https://github.com/vatesfr/xen-orchestra/issues/700)
