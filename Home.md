@@ -11,7 +11,7 @@ This is a list of potentials ideas to improve Xen Orchestra. It helps to get cre
 * External cloud provider instances display [#398](https://github.com/vatesfr/xen-orchestra/issues/398)
 * REST API [#700](https://github.com/vatesfr/xen-orchestra/issues/700)
 * XS HA via XOA [#1540](https://github.com/vatesfr/xen-orchestra/issues/1540)
-* Expose OVS features [#1746](https://github.com/vatesfr/xen-orchestra/issues/1746)
+* ~~Expose OVS features~~ done with https://xen-orchestra.com/blog/xo-sdn-controller/
 
 ### btrfs support for local backup remote
 
